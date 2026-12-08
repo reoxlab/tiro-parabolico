@@ -2,7 +2,7 @@
 import math
 import unittest
 
-from miguel import medir, trayectoria
+from tiro_parabolico import medir, trayectoria
 from render import COLORES, FPS, ORIGEN, angulo_en, color, fotograma, fuente, LINEAS
 
 

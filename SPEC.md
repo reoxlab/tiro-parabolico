@@ -1,4 +1,4 @@
-# SPEC — miguel-proyectiles (Miguel, el proyectil: de 0° a 90°, grado a grado)
+# SPEC — tiro-parabolico (Miguel, el proyectil: de 0° a 90°, grado a grado)
 
 ## Fuente (solo interna, NO en vídeo ni texto de publicación)
 - avisualizephysics, IG reel `DfE2haIIvi3`, 2026-10-29.
@@ -82,29 +82,35 @@ h₀ = 0 m (cañón sobre la línea de suelo), g = 9,81 m/s².
 
 ## Vídeo
 - 45,0 s, 1080×1920, 30 fps, H.264 + AAC.
-- Panel con el código Python COMPLETO al inicio
-  (`miguel.py`), con desplazamiento por el archivo real.
+- Sin panel de código al inicio: se abre con la simulación
+  (gancho 0–3 s). El código aparece como fragmento breve a
+  mitad del vídeo (1–6 líneas clave, fijas, con letra grande
+  y zoom); el archivo completo (`tiro_parabolico.py`) queda en el repo
+  y enlazado en la descripción.
 - Logo v2 circuito dorado visible en la cabecera.
 - «Simulado con Python» abajo.
 - Tarjeta de suscripción solo al final («Ciencia y tecnología
   sin humo» + @reoxlab).
-- Fases: 0–12 s código; 12–14 s cañón, suelo y fórmulas;
-  14–38 s barrido 0°→90° con el abanico creciendo y el HUD
-  en vivo; 38–42 s fotograma final en 90° con los medidos;
-  42–45 s resultados y tarjeta.
+- Fases: 0–3 s gancho (barrido en movimiento + pregunta en
+  pantalla); 3–10 s cañón, suelo y fórmulas; 10–20 s barrido
+  0°→~45° (el cambio: el ángulo crece); 20–24 s fragmento
+  breve de código (líneas clave de `tiro_parabolico.py`, fijas, con
+  zoom); 24–38 s barrido hasta 90° con el abanico creciendo
+  y el HUD en vivo; 38–42 s fotograma final en 90° con los
+  medidos; 42–45 s resultados y tarjeta.
 
 ## Máquina y cola
 - Magi, Python. **Construye Codex** (cuenta nueva
   gabbellence, Plus, sesión de rixuko en Magi; la cuenta
   vieja de reox sigue limitada hasta 2026-12-15 15:03).
-- Lanzador: `~/workspace/miguel-proyectiles-codex-launch.sh`
+- Lanzador: `~/workspace/tiro-parabolico-codex-launch.sh`
   (puerta: carga < 4, ningún `codex exec` ni agy, y vídeo
   anterior existente; espera máxima 6 h).
 - Posición en cola Magi: 29.ª, detrás de
   pi-triangulo-pascal. El build espera el vídeo de
   `pi-triangulo-pascal`.
-- Repos: Gitea privado `fpena/miguel-proyectiles`, rama
-  `dev`; GitHub público `reoxlab/miguel-proyectiles`.
+- Repos: Gitea privado `fpena/tiro-parabolico`, rama
+  `dev`; GitHub público `reoxlab/tiro-parabolico`.
   Espejo tras verificar.
 
 ## Publicación
@@ -113,7 +119,7 @@ h₀ = 0 m (cañón sobre la línea de suelo), g = 9,81 m/s².
 - Programar FB/YT el sáb 20 feb 2027 19:00 y X el sáb
   20 feb 2027 19:15.
 - Texto de publicación:
-  `~/workspace/reoxlab/miguel-proyectiles-texto-publicacion.md`
+  `~/workspace/reoxlab/tiro-parabolico-texto-publicacion.md`
   (BORRADOR hasta medir).
 - X: texto corto de 280 caracteres como máximo (el texto
   completo no cabe); publicar por navegador del dispositivo,
@@ -139,8 +145,8 @@ h₀ = 0 m (cañón sobre la línea de suelo), g = 9,81 m/s².
 8. Cañón gris en el extremo izquierdo de la línea de
    suelo, girando con θ; puntos luminosos sobre la
    trayectoria vigente.
-9. Vídeo 45,0 s, 1080×1920, 30 fps, con audio real; panel con
-   código completo, logo v2 y «Simulado con Python» visibles
-   en fotogramas leídos.
+9. Vídeo 45,0 s, 1080×1920, 30 fps, con audio real; fragmento
+   breve de código con las líneas clave, logo v2 y «Simulado
+   con Python» visibles en fotogramas leídos.
 10. Texto de publicación actualizado con los medidos, sin
     BORRADOR y sin leyenda de crédito.

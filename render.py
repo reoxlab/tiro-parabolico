@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-from miguel import GRAVEDAD, VELOCIDAD, medir, trayectoria
+from tiro_parabolico import GRAVEDAD, VELOCIDAD, medir, trayectoria
 
 RAIZ = Path(__file__).resolve().parent
 VIDEO = RAIZ / "video"
@@ -66,7 +66,7 @@ def angulo_en(indice):
 
 
 PANTALLA = [[pantalla(x, y) for _, x, y in puntos] for puntos in CURVAS]
-LINEAS = (RAIZ / "miguel.py").read_text().splitlines()
+LINEAS = (RAIZ / "tiro_parabolico.py").read_text().splitlines()
 
 
 def base():
@@ -90,7 +90,7 @@ def panel_codigo(imagen, indice):
     dibujo = ImageDraw.Draw(imagen)
     dibujo.text((75, 368), "Miguel, el proyectil", font=fuente(70, "negrita"), fill=CLARO)
     dibujo.rounded_rectangle((75, 524, 1005, 1519), radius=24, fill="#15212d")
-    dibujo.text((106, 558), "miguel.py", font=fuente(32, "mono"), fill=ORO)
+    dibujo.text((106, 558), "tiro_parabolico.py", font=fuente(32, "mono"), fill=ORO)
     dibujo.line((106, 624, 974, 624), fill="#415664", width=2)
     panel = Image.new("RGB", (882, 848), "#15212d")
     texto = ImageDraw.Draw(panel)
@@ -205,7 +205,7 @@ def renderizar():
     VIDEO.mkdir(exist_ok=True)
     onda = VIDEO / "audio-cc0.wav"
     audio(onda)
-    destino = VIDEO / "miguel-proyectiles-9x16-v100.mp4"
+    destino = VIDEO / "tiro-parabolico-9x16-v100.mp4"
     temporal = destino.with_suffix(".tmp.mp4")
     comando = [
         "ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
