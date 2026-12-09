@@ -1,7 +1,7 @@
 # SPEC — tiro-parabolico (Miguel, el proyectil: de 0° a 90°, grado a grado)
 
 ## Fuente (solo interna, NO en vídeo ni texto de publicación)
-- avisualizephysics, IG reel `DfE2haIIvi3`, 2026-10-29.
+- avisualizephysics, IG reel, 2026-10-29.
   Verificado en pantalla 2026-12-07 22:10 (navegador, 19 min,
   varias vueltas con sonido): bucle de unos 19 s (reinicios
   cada 18,9 s); barrido de 0° a 90° en unos 16 s y luego unos
@@ -20,7 +20,7 @@
   línea rosa vertical en el borde izquierdo, puntos rosas,
   cúpula completa, altura máxima y alcance cero; sin texto
   de cierre ni créditos, reinicia de golpe. Textos en
-  pantalla: «Projectile X Miguel», «@avisualizephysics»,
+  pantalla: «Projectile X Miguel», «el autor original»,
   «θ = X°» en grande (X de 0° a 90°, grado a grado), barra
   de progreso fina bajo θ, «PROJECTILE MOTION» y las
   fórmulas «x(t) = v₀cos(θ)t» y

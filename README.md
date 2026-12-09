@@ -8,4 +8,4 @@ La pista instrumental se sintetiza en `render.py` a 120 pulsos por minuto. Se de
 
 ## Referencia interna
 
-avisualizephysics, reel de Instagram `DfE2haIIvi3`, 29 de octubre de 2026. Se verificó en pantalla el 7 de diciembre de 2026. Los detalles de la referencia y de la cola se registran en `SPEC.md`.
+avisualizephysics, 29 de octubre de 2026. Se verificó en pantalla el 7 de diciembre de 2026. Los detalles de la referencia y de la cola se registran en `SPEC.md`.
